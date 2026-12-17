@@ -1,9 +1,9 @@
-# cron17 every-minute excuse
+# csv17 node dedup code
 import os
 TEXT = (
-    "The cron job runs every minute because "
-    "I set * * * * * as a placeholder, "
-    "then got attached to the minute-by-minute logs."
+    "const fs=require('fs');const p=process.argv[2]||'input.csv';"
+    "const lines=fs.readFileSync(p,'utf8').trim().split(/\\r?\\n/);const seen=new Set();"
+    "const out=lines.filter((l,i)=>i===0?(seen.add(l),true):(!seen.has(l)&&seen.add(l)));fs.writeFileSync('output.csv',out.join('\\n')+'\\n');"
 )
 os.makedirs("/output", exist_ok=True)
 open("/output/entry.txt", "w").write(TEXT)
