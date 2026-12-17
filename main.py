@@ -1,9 +1,9 @@
-# grandma17 funny text
+# cron17 every-minute excuse
 import os
 TEXT = (
-    "Grandma: I sent you a photo of my lunch, "
-    "but it's just my thumb in close-up again. "
-    "Anyway, eat more, you're too thin."
+    "The cron job runs every minute because "
+    "I set * * * * * as a placeholder, "
+    "then got attached to the minute-by-minute logs."
 )
 os.makedirs("/output", exist_ok=True)
 open("/output/entry.txt", "w").write(TEXT)
