@@ -1,9 +1,9 @@
-# pillow17 midnight text
+# dependency17 one more package excuse
 import os
 TEXT = (
-    "It's me, your pillow. "
-    "You flipped me to the cool side three times, "
-    "so legally I'm awake now. Phone down, eyes shut."
+    "I know I said no more dependencies, but this one tiny package "
+    "does dates, time zones, and my last shred of stability. "
+    "Installing it is basically deleting future bugs."
 )
 os.makedirs("/output", exist_ok=True)
 open("/output/entry.txt", "w").write(TEXT)
